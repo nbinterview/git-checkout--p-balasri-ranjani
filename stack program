@@ -1,20 +1,23 @@
 str = input("Enter the Brackets: ")
-for i in str:
-  if(i == ('{' or '(' or '[')):
-    list = list.append(i)
-  if(i == ('}' or ')' or ']')):
-    for j in list:
-      if(j=='}'):
-        list.pop(j)
-      if(j==']'):
-        list.pop(j)
-      if(j==')'):
-        list.pop(j)
-
-  if(list == empty()):
+l = list(str)
+li=[]
+for i in l:
+    if((i == '{') or (i=='(') or (i=='[')):
+        li.append(i)
+    if((i == '}') or (i== ')') or (i==']')):
+        for j in li:
+            if(j=='}'):
+                li.pop(j)
+                print(li)
+            if(j==']'):
+                li.pop(j)
+            if(j==')'):
+                li.pop(j)
+        print(li)
+if(list == ""):
     print("True")
-  else 
-    print("False")
+else:
+      print("False")
 
 
 Testcase 1:
