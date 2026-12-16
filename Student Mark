@@ -1,0 +1,65 @@
+<!Doctype html>
+<html>
+<head>
+table,th,td {
+  border : 1px solid black;
+  border-collapse: collapse;
+}
+#page2 {
+background-color : skyblue;
+margin : 20px;
+width : 50 px;
+height : 70 px;
+text : black;
+font weight : bold;
+}
+</head>
+<body>
+<section id="page1">
+<h1> Student Details </p>
+<table>
+  <tr>
+    <th>ROLL NO</th>
+    <th>NAME</th>
+    <th>DEPARTMENT</th>  
+  </tr>
+  <tr>
+    <td>101</td>
+    <td>Bala</td>
+    <td>ECE</td>
+  </tr>
+  <tr>
+    <td>102</td>
+    <td>Hari</td>
+    <td>CSE</td>
+  </tr>
+  <tr>
+    <td>103</td>
+    <td>Priya</td>
+    <td>ECE</td>
+  </tr>
+  <tr>
+    <td>104</td>
+    <td>Uma</td>
+    <td>CSE</td>
+  </tr>
+  <tr>
+    <td>105</td>
+    <td>Ram</td>
+    <td>ECE</td>
+  </tr>
+</table>
+</section>
+
+<section id=page2>
+<label name = roll value = 101> Roll No </label>
+<input type = text id = roll></input>
+<label name = username value = John> Name </label>
+<input type = text id = username></input>
+<label name = dept value = ECE > Department </label>
+<input type = select class = depart id = dept>ECE</input>
+<input type = select class = depart id = dept>CSE</input>
+<button type = submit onclick = #page1> Add Student </button>
+</section>
+</body>
+</html>
