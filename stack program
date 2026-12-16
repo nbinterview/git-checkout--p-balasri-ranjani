@@ -1,0 +1,31 @@
+str = input("Enter the Brackets: ")
+for i in str:
+  if(i == ('{' or '(' or '[')):
+    list = list.append(i)
+  if(i == ('}' or ')' or ']')):
+    for j in list:
+      if(j=='}'):
+        list.pop(j)
+      if(j==']'):
+        list.pop(j)
+      if(j==')'):
+        list.pop(j)
+
+  if(list == empty()):
+    print("True")
+  else 
+    print("False")
+
+
+Testcase 1:
+Enter the Brackets: {([])}
+True
+
+Testcase 2:
+Enter the Brackets: {(({{)}
+False
+
+Testcase 3:
+Enter the Brackets: .
+False
+
