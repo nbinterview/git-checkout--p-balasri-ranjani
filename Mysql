@@ -1,0 +1,28 @@
+Create database schema;
+use database schema;
+create table students(id int, roll_no int primary key, name varchar(30),department varchar(30))
+insert into students(12,101,"bala","ECE");
+insert into students(11,102,"hari","CSE");
+insert into students(12,103,"ram","ECE");
+insert into students(11,104,"priya","CSE");
+insert into students(12,105,"uma","ECE");
+
+Create database queries;
+use database queries;
+create table marks(id int, student_id int foreign key, subject varchar(30),score int)
+insert into marks(1,101,"DSP",90);
+insert into marks(2,102,"CN",70);
+insert into marks(3,103,"MC",50);
+insert into marks(4,104,"CPP",80);
+insert into marks(5,105,"JAVA",50);
+insert into marks(6,101,"C",90);
+insert into marks(7,102,"PE",70);
+insert into marks(8,103,"CA",50);
+insert into marks(9,104,"DSA",80);
+insert into marks(10,105,"DP",50);
+
+join right from marks with students
+where students.roll_no == marks.student_id as studetails;
+select name from studetails where score <=40;
+
+select count(roll_no) from students where duplicate(department );
